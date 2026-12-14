@@ -1,0 +1,2 @@
+# Indian-Job-Market-Analytics-A-Comprehensive-Analysis-of-Employment-Trends
+An end-to-end data analytics project exploring employment trends in India using Python. Includes data cleaning, preprocessing, exploratory data analysis, statistical analysis, and interactive visualizations to uncover insights into job roles, hiring companies, salary trends, experience requirements, in-demand skills, and geographical distribution
